@@ -1,0 +1,14 @@
+/Users/asifhajizade/Desktop/base/projects/SpaceInvaders/bin/Debug/net9.0/SpaceInvaders
+/Users/asifhajizade/Desktop/base/projects/SpaceInvaders/bin/Debug/net9.0/SpaceInvaders.deps.json
+/Users/asifhajizade/Desktop/base/projects/SpaceInvaders/bin/Debug/net9.0/SpaceInvaders.runtimeconfig.json
+/Users/asifhajizade/Desktop/base/projects/SpaceInvaders/bin/Debug/net9.0/SpaceInvaders.dll
+/Users/asifhajizade/Desktop/base/projects/SpaceInvaders/bin/Debug/net9.0/SpaceInvaders.pdb
+/Users/asifhajizade/Desktop/base/projects/SpaceInvaders/obj/Debug/net9.0/SpaceInvaders.GeneratedMSBuildEditorConfig.editorconfig
+/Users/asifhajizade/Desktop/base/projects/SpaceInvaders/obj/Debug/net9.0/SpaceInvaders.AssemblyInfoInputs.cache
+/Users/asifhajizade/Desktop/base/projects/SpaceInvaders/obj/Debug/net9.0/SpaceInvaders.AssemblyInfo.cs
+/Users/asifhajizade/Desktop/base/projects/SpaceInvaders/obj/Debug/net9.0/SpaceInvaders.csproj.CoreCompileInputs.cache
+/Users/asifhajizade/Desktop/base/projects/SpaceInvaders/obj/Debug/net9.0/SpaceInvaders.dll
+/Users/asifhajizade/Desktop/base/projects/SpaceInvaders/obj/Debug/net9.0/refint/SpaceInvaders.dll
+/Users/asifhajizade/Desktop/base/projects/SpaceInvaders/obj/Debug/net9.0/SpaceInvaders.pdb
+/Users/asifhajizade/Desktop/base/projects/SpaceInvaders/obj/Debug/net9.0/SpaceInvaders.genruntimeconfig.cache
+/Users/asifhajizade/Desktop/base/projects/SpaceInvaders/obj/Debug/net9.0/ref/SpaceInvaders.dll
